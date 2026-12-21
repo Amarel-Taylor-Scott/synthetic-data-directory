@@ -1,13 +1,13 @@
-"""Synthetic Data Directory — curated registry.
+"""Synthetic Data Directory: curated registry.
 
-A catalog of tools to **generate synthetic & mock data** — synthetic tabular /
+A catalog of tools to **generate synthetic & mock data**: synthetic tabular /
 relational data, LLM-driven dataset generation, fake/mock data libraries, and
 managed synthetic-data platforms.
 
 Each entry records: name, org, category, whether it is open source, its license
 (or "Proprietary"), a short note, and a canonical link (GitHub repo for OSS,
 homepage for hosted services). Some tools are source-available under non-OSI
-licenses (e.g. SDV's Business Source License) — those are flagged accordingly.
+licenses (e.g. SDV's Business Source License): those are flagged accordingly.
 Uncertain licenses/URLs are omitted rather than guessed.
 """
 
@@ -46,7 +46,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public synthetic-data tools (links only).
+# Registry: curated, public synthetic-data tools (links only).
 # Licenses verified to best effort; uncertain ones omitted.
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
@@ -59,6 +59,10 @@ TOOLS: list[Tool] = [
          "https://github.com/opendp/smartnoise-sdk", True, "MIT",
          note="Differentially-private synthetic data and queries.",
          tags=("privacy", "dp")),
+    Tool("org-brain-generator", "Teleion Labs", Category.synthetic_tabular,
+         "https://github.com/Amarel-Taylor-Scott/org-brain-generator", True, "MIT",
+         note="Pure-stdlib synthetic multi-department enterprise Org Brain fleet & 200K 0-100 analog question-set generator (70% default usable confidence).",
+         tags=("enterprise", "sqlite", "question-sets", "analog", "stdlib")),
 
     # --- LLM dataset generation ---
     Tool("Distilabel", "Argilla", Category.llm_data_gen,
@@ -69,6 +73,10 @@ TOOLS: list[Tool] = [
          "https://github.com/datadreamer-dev/DataDreamer", True, "MIT",
          note="Prompting, synthetic data, and training workflows for LLMs.",
          tags=("llm", "workflows")),
+    Tool("interrogation-compiler", "Amarel-Taylor-Scott", Category.llm_data_gen,
+         "https://github.com/Amarel-Taylor-Scott/interrogation-compiler", True, "MIT",
+         note="Deterministic combinatorial generator compiling code and document artifacts across a 46-dimension question taxonomy into structured evaluation interrogations.",
+         tags=("evaluation", "questions", "combinatorial", "code")),
 
     # --- Fake / mock data ---
     Tool("Faker", "joke2k", Category.faker_mock,

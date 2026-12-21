@@ -1,4 +1,4 @@
-"""Synthetic Data Directory — CLI.
+"""Synthetic Data Directory: CLI.
 
 Search, filter, and export a curated registry of synthetic-data tools, and
 regenerate the README from it.
