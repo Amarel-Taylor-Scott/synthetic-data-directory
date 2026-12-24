@@ -1,0 +1,16 @@
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory", "to": "github:Amarel-Taylor-Scott/interrogation-compiler", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory", "to": "github:argilla-io/distilabel", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory", "to": "github:datadreamer-dev/datadreamer", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory", "to": "github:joke2k/faker", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory", "to": "github:lk-geimfari/mimesis", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory", "to": "github:opendp/smartnoise-sdk", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory", "to": "github:sdv-dev/sdv", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/synthetic-data-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/synthetic-data-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/synthetic-data-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/synthetic-data-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory/data.py", "to": "github:Amarel-Taylor-Scott/synthetic-data-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory/main.py", "to": "github:Amarel-Taylor-Scott/synthetic-data-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory/report.py", "to": "github:Amarel-Taylor-Scott/synthetic-data-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/synthetic-data-directory/tests", "to": "github:Amarel-Taylor-Scott/synthetic-data-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
